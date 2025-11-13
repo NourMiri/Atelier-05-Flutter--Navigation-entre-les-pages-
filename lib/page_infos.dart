@@ -5,17 +5,23 @@ class PageInfos extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-     return Scaffold(
+    return Scaffold(
       appBar: AppBar(title: const Text("Page d'infos")),
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
-          children: const [
-            Text("Bienvenue sur la page Infos !"),
+          children: [
+            const Text("Bienvenue sur la page Infos !"),
+            const SizedBox(height: 20),
+            ElevatedButton(
+              onPressed: () {
+                Navigator.pop(context);
+              },
+              child: const Text("Page précédente"),
+            ),
           ],
         ),
       ),
     );
   }
 }
-   
