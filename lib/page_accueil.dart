@@ -24,4 +24,3 @@ class _PageAccueilState extends State<PageAccueil> {
   }
 }
     
-  
